@@ -1,0 +1,128 @@
+Analysis: Rhizobia_Original 
+Samples: 15 
+ASVs: 1709 
+Selected environmental variables: MBC, TK, pH, APP, NAG 
+Correlation threshold: 0.9 
+VIF threshold: 10 
+Permutation number: 9999 
+Marginal P-adjustment method: BH 
+
+Final VIF:
+ Variable      VIF
+      MBC 4.650986
+       TK 2.203496
+       pH 2.947199
+      APP 5.839609
+      NAG 8.206211
+
+RDA model summary:
+
+Call:
+rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected) 
+
+Partitioning of variance:
+              Inertia Proportion
+Total          0.2537     1.0000
+Constrained    0.1292     0.5093
+Unconstrained  0.1245     0.4907
+
+Eigenvalues, and their contribution to the variance 
+
+Importance of components:
+                         RDA1    RDA2    RDA3    RDA4    RDA5     PC1     PC2     PC3     PC4     PC5     PC6
+Eigenvalue            0.04891 0.03348 0.02366 0.01248 0.01066 0.02947 0.01586 0.01441 0.01370 0.01211 0.01035
+Proportion Explained  0.19281 0.13197 0.09328 0.04918 0.04203 0.11619 0.06252 0.05681 0.05399 0.04775 0.04080
+Cumulative Proportion 0.19281 0.32478 0.41806 0.46724 0.50926 0.62545 0.68797 0.74478 0.79878 0.84653 0.88733
+                          PC7      PC8      PC9
+Eigenvalue            0.01011 0.009323 0.009147
+Proportion Explained  0.03986 0.036751 0.036057
+Cumulative Proportion 0.92719 0.963943 1.000000
+
+Accumulated constrained eigenvalues
+Importance of components:
+                         RDA1    RDA2    RDA3    RDA4    RDA5
+Eigenvalue            0.04891 0.03348 0.02366 0.01248 0.01066
+Proportion Explained  0.37861 0.25913 0.18316 0.09657 0.08253
+Cumulative Proportion 0.37861 0.63775 0.82091 0.91747 1.00000
+
+
+Overall permutation test:
+Permutation test for rda under reduced model
+Permutation: free
+Number of permutations: 9999
+
+Model: rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected)
+         Df Variance     F Pr(>F)    
+Model     5  0.12919 1.868  1e-04 ***
+Residual  9  0.12449                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Axis permutation test:
+Permutation test for rda under reduced model
+Forward tests for axes
+Permutation: free
+Number of permutations: 9999
+
+Model: rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected)
+         Df Variance      F Pr(>F)    
+RDA1      1 0.048913 3.5362 0.0001 ***
+RDA2      1 0.033478 2.6892 0.0016 ** 
+RDA3      1 0.023663 2.0908 0.0599 .  
+RDA4      1 0.012476 1.2026 0.4779    
+RDA5      1 0.010662 1.1133 0.4779    
+Residual  9 0.124491                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Marginal permutation test:
+Permutation test for rda under reduced model
+Marginal effects of terms
+Permutation: free
+Number of permutations: 9999
+
+Model: rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected)
+         Df Variance      F Pr(>F)   
+MBC       1 0.018361 1.3274 0.1163   
+TK        1 0.016479 1.1914 0.2500   
+pH        1 0.027294 1.9732 0.0083 **
+APP       1 0.013602 0.9833 0.4747   
+NAG       1 0.022523 1.6283 0.0411 * 
+Residual  9 0.124491                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Marginal test with adjusted P values:
+ Community    Niche Variable Df   Variance  F_value  P_raw P_adjusted P_adjust_method Significance_raw
+  Rhizobia Original      MBC  1 0.01836053 1.327365 0.1163  0.1938333              BH               ns
+  Rhizobia Original       TK  1 0.01647947 1.191375 0.2500  0.3125000              BH               ns
+  Rhizobia Original       pH  1 0.02729433 1.973229 0.0083  0.0415000              BH               **
+  Rhizobia Original      APP  1 0.01360201 0.983350 0.4747  0.4747000              BH               ns
+  Rhizobia Original      NAG  1 0.02252281 1.628274 0.0411  0.1027500              BH                *
+ Significance_adjusted      VIF
+                    ns 4.650986
+                    ns 2.203496
+                     * 2.947199
+                    ns 5.839609
+                    ns 8.206211
+
+Sequential permutation test:
+Permutation test for rda under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 9999
+
+Model: rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected)
+         Df Variance      F Pr(>F)    
+MBC       1 0.037278 2.6950 0.0002 ***
+TK        1 0.015364 1.1108 0.2962    
+pH        1 0.036718 2.6545 0.0002 ***
+APP       1 0.017308 1.2513 0.1800    
+NAG       1 0.022523 1.6283 0.0411 *  
+Residual  9 0.124491                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-squared:
+ Community    Niche Sample_n ASV_n Environmental_variable_n R_squared Adjusted_R_squared
+  Rhizobia Original       15  1709                        5 0.5092639          0.2366327

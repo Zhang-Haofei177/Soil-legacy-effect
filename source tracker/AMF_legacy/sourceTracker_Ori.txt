@@ -1,0 +1,16 @@
+Nodule	Rhizosphere	Root	Rootzone	Unknown
+CK.O.1	0	0	0	0	1
+CK.O.2	0	1e-04	0	0	0.9999
+CK.O.3	0	0	0	0	1
+CK.O.4	0	0	0	0	1
+CK.O.5	0	0	0	0	1
+M.O.1	0	0	0	0	1
+M.O.2	0	0	0	0	1
+M.O.3	0	0	0	0	1
+M.O.4	0	0	0	0	1
+M.O.5	0	0	0	0	1
+NPK.O.1	0	0	0	0	1
+NPK.O.2	0	0	0	0	1
+NPK.O.3	0	0	0	0	1
+NPK.O.4	0	0	0	0	1
+NPK.O.5	0	0	1e-04	1e-04	0.9998

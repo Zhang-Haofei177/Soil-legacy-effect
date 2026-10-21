@@ -1,0 +1,4 @@
+Source,Df,SumOfSqs,R2,F,p
+Treatment,2,44.027,0.629,10.171,0.001
+Residual,12,25.973,0.371,NA,NA
+Total,14,70,1,NA,NA

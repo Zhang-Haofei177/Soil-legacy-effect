@@ -1,0 +1,5 @@
+"Community","Niche","Term","Df","Variance","F_value","P_raw"
+"Rhizobia","Original","Model",5,0.129191013030067,1.86795915040535,1e-04
+"Rhizobia","Original","Residual",9,0.124490850564724,NA,NA
+"AMF","Original","Model",5,0.135389165346246,1.92880524559038,1e-04
+"AMF","Original","Residual",9,0.126347902765398,NA,NA

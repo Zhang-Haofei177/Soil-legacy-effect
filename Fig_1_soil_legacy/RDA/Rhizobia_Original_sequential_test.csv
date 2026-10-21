@@ -1,0 +1,7 @@
+"Community","Niche","Variable","Df","Variance","F_value","P_raw"
+"Rhizobia","Original","MBC",1,0.0372782867897664,2.69501396758043,2e-04
+"Rhizobia","Original","TK",1,0.015364262277595,1.11075119071874,0.2962
+"Rhizobia","Original","pH",1,0.0367175986806676,2.65447931817447,2e-04
+"Rhizobia","Original","APP",1,0.0173080573827622,1.25127682667629,0.18
+"Rhizobia","Original","NAG",1,0.0225228078992761,1.62827444887684,0.0411
+"Rhizobia","Original","Residual",9,0.124490850564724,NA,NA

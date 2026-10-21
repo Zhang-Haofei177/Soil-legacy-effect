@@ -1,0 +1,2 @@
+"Community","Niche","n_samples","n_ASVs","n_environmental_variables","R2","adjusted_R2","overall_F","overall_P","selected_variables","maximum_final_VIF","VIF_threshold","correlation_threshold"
+"Rhizobia","Original",15,1709,5,0.509263891392825,0.236632719944395,1.86795915040535,0.001,"MBC;TK;pH;APP;NAG",8.20621059677465,10,0.9

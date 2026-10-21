@@ -1,0 +1,7 @@
+"Setting","Value"
+"Permutation_number","9999"
+"Random_seed","123"
+"Minimum_sample_number","9"
+"Correlation_threshold","0.9"
+"VIF_threshold","10"
+"Marginal_P_adjustment_method","BH"

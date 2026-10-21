@@ -1,0 +1,4 @@
+Niche,Microbe_var,Microbe_label,r,p,p_adj,n
+Root,AMF_richness,AMF richness,0.644,0.009497029572702266,0.12346138444512947,15
+Root,AMF_Glomus,Glomus,-0.59,0.020639834979945065,0.1341589273696429,15
+Rootzone,Rhi_Pseudolabrys,Pseudolabrys,-0.534,0.040349170462624685,0.2981372484189346,15

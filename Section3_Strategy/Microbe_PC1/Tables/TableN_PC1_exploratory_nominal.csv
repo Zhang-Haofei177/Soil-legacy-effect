@@ -1,0 +1,17 @@
+Niche,Network_var,Network_label,r,p,n,p_adj,sig
+Root,Node,Node number,-0.862,3.604579797730672e-5,15,2.8836638381845377e-4,***
+Root,Robustness_NaturalConn,Robustness,-0.827,1.4436631868109572e-4,15,4.313191164726065e-4,***
+Root,Cohesion_Positive,Positive cohesion,-0.823,1.6174466867722746e-4,15,4.313191164726065e-4,***
+Rhizosphere,Robustness_NaturalConn,Robustness,-0.814,2.186293656035189e-4,15,0.0017490349248281511,**
+Root,Edge,Edge number,-0.806,2.872919336039347e-4,15,5.745838672078694e-4,***
+Root,Degree,Average degree,-0.768,8.261803860410919e-4,15,0.0013218886176657471,**
+Nodule,Cohesion_Ratio,Cohesion ratio (pos/neg),0.706,0.003261284099154877,15,0.026090272793239017,*
+Rootzone,Cohesion_Ratio,Cohesion ratio (pos/neg),0.705,0.0033114254434240802,15,0.020960090085310655,*
+Rootzone,Cohesion_Positive,Positive cohesion,0.68,0.005240022521327664,15,0.020960090085310655,*
+Root,Cohesion_Ratio,Cohesion ratio (pos/neg),-0.667,0.006584302533843759,15,0.008779070045125011,**
+Rhizosphere,Degree,Average degree,-0.638,0.01055602979671257,15,0.030275235484942493,*
+Rhizosphere,Edge,Edge number,-0.628,0.012269316772307663,15,0.030275235484942493,*
+Rhizosphere,Cohesion_Positive,Positive cohesion,-0.613,0.015137617742471247,15,0.030275235484942493,*
+Root,Density,Network density,-0.556,0.03152498250295653,15,0.03602855143195032,*
+Rhizosphere,Cohesion_Negative,Negative cohesion,-0.548,0.03455870397968855,15,0.05529392636750168,
+Rhizosphere,Node,Node number,-0.524,0.04509395811758761,15,0.05912461793488877,

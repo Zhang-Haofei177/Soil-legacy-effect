@@ -1,0 +1,20 @@
+Fig. S3 / 图 S3
+English:
+Figure S3. Relative abundance of rhizobial genera across different treatments and niches. Stacked bar charts showing the relative abundance (in percentage) of the top 20 most abundant genera (plus "Others" for the remaining low‐abundance genera) in the rhizobial community. Samples were collected from five distinct niches: MFS (original soil), RZS (rootzone soil), RS (rhizosphere soil), RE (root endosphere), and NE (nodule endosphere). Treatments include CK (control without fertilizer), M (organic manure), and NPK (chemical nitrogen, phosphorus, and potassium fertilizer). The y‑axis represents relative abundance (%), and the x‑axis indicates the treatment groups. Each genus is color‑coded as shown in the legend; genus names are presented in italics. The category "Others" aggregates all genera with abundances below the top‑20 threshold. The plot is faceted by niche to facilitate comparison across compartments. Data are derived from amplicon sequencing of the nodC or nifH marker genes (or 16S rRNA if applicable; specify actual marker if known) and are based on three biological replicates per treatment (not shown).
+
+中文：
+图 S3. 不同处理与生态位下根瘤菌属水平的相对丰度。 堆叠条形图展示了根瘤菌群落中丰度前 20 的属（剩余低丰度属合并为“Others”）的相对丰度（百分比）。样本来源于五个不同的生态位：MFS（原土）、RZS（根际土）、RS（根际）、RE（根内）、NE（根瘤内）。处理包括 CK（不施肥对照）、M（有机肥）和 NPK（氮磷钾化肥）。纵轴表示相对丰度（%），横轴表示处理组。不同属用图例中的颜色区分，属名以斜体显示。“Others”表示丰度低于前 20 名的所有属的汇总。图形按生态位分面，便于比较不同生态位间的群落组成。数据基于目标基因（如 nodC 或 nifH，或 16S rRNA 基因）的扩增子测序，每个处理设置三个生物学重复（图中未显示）。
+
+Fig. S4 / 图 S4
+English:
+Figure S4. Relative abundance of arbuscular mycorrhizal fungal (AMF) genera across different treatments and niches. Stacked bar charts displaying the relative abundance (in percentage) of the top 20 most abundant genera (plus "Others" for the remaining rare genera) in the AMF community. The same five niches (MFS, RZS, RS, RE, NE) and three treatments (CK, M, NPK) as in Fig. S3 are presented. The y‑axis shows relative abundance (%), and the x‑axis shows the treatment groups. Each genus is distinguished by a unique color in the legend; genus names are italicized. The "Others" category includes all genera not ranked within the top 20. Facets represent different niches to allow direct visual comparison among compartments. Sequencing was performed using AMF‑specific primers (e.g., 18S rRNA or ITS region) with three biological replicates per treatment (not shown). This figure complements the rhizobial composition shown in Fig. S3.
+
+中文：
+图 S4. 不同处理与生态位下丛枝菌根真菌（AMF）属水平的相对丰度。 堆叠条形图展示了 AMF 群落中丰度前 20 的属（其余稀有属合并为“Others”）的相对丰度（百分比）。图中呈现与图 S3 相同的五个生态位（MFS、RZS、RS、RE、NE）和三种处理（CK、M、NPK）。纵轴为相对丰度（%），横轴为处理组。不同属在图例中以不同颜色表示，属名使用斜体。“Others”涵盖所有未进入前 20 名的属。按生态位分面，便于各生态位间的直观比较。测序采用 AMF 特异性引物（如 18S rRNA 或 ITS 区域），每个处理设三个生物学重复（图中未显示）。本图作为根瘤菌组成（图 S3）的补充。
+
+通用补充说明（可酌情添加至两个图注末尾）
+English (optional addition):
+The relative abundance was calculated as the percentage of each genus within each sample, based on the number of reads assigned to that genus divided by total reads per sample. Only genera with an average relative abundance ≥ 1% across all samples were considered for the top‑20 list; otherwise, the threshold was determined by the cumulative abundance to retain at least 20 genera while keeping the "Others" category below 5% (if applicable). The color palettes are consistent within each figure.
+
+中文（可选补充）：
+相对丰度计算为每个样本中该属的 reads 数占该样本总 reads 数的百分比。前 20 属的筛选依据为所有样本中平均相对丰度 ≥ 1%（或通过累计丰度确定阈值，确保保留至少 20 个属且“Others”占比低于 5%）。各图内颜色方案保持一致。

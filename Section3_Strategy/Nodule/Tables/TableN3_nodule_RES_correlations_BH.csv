@@ -1,0 +1,11 @@
+Row,Col,r,p,p_adj,sig,Row_label,Col_label
+Nodule_number,PC1,-0.20682128843545422,0.45955607323126735,0.4929222888698488,,Nodule number,PC1 (Conservation)
+Nodule_fresh_weight,PC1,-0.5194064209796447,0.04722368424103183,0.09444736848206366,,Nodule fresh weight (g),PC1 (Conservation)
+Nodule_single_mg,PC1,-0.548689512244495,0.034168173390612025,0.08542043347653006,,Single nodule weight (mg),PC1 (Conservation)
+Nodule_to_root,PC1,-0.6979190082846255,0.0038130603283149014,0.01906530164157451,*,Nodule:root mass ratio (g/g),PC1 (Conservation)
+Nodule_per_length,PC1,-0.22586453750632504,0.4182733435577035,0.4929222888698488,,Nodule density (n/cm root),PC1 (Conservation)
+Nodule_number,PC2,-0.19204008690681537,0.4929222888698488,0.4929222888698488,,Nodule number,PC2 (Collaboration)
+Nodule_fresh_weight,PC2,0.3767827218475575,0.16625606326557463,0.2770934387759577,,Nodule fresh weight (g),PC2 (Collaboration)
+Nodule_single_mg,PC2,0.5647688505212233,0.02826731439050391,0.08542043347653006,,Single nodule weight (mg),PC2 (Collaboration)
+Nodule_to_root,PC2,0.3272345767892634,0.2338277944398025,0.334039706342575,,Nodule:root mass ratio (g/g),PC2 (Collaboration)
+Nodule_per_length,PC2,0.7082188607972986,0.0031289788523953207,0.01906530164157451,*,Nodule density (n/cm root),PC2 (Collaboration)

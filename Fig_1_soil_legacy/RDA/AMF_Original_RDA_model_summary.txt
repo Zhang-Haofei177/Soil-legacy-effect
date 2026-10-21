@@ -1,0 +1,126 @@
+Analysis: AMF_Original 
+Samples: 15 
+ASVs: 3304 
+Selected environmental variables: MBC, TK, pH, APP, NAG 
+Correlation threshold: 0.9 
+VIF threshold: 10 
+Permutation number: 9999 
+Marginal P-adjustment method: BH 
+
+Final VIF:
+ Variable      VIF
+      MBC 4.650986
+       TK 2.203496
+       pH 2.947199
+      APP 5.839609
+      NAG 8.206211
+
+RDA model summary:
+
+Call:
+rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected) 
+
+Partitioning of variance:
+              Inertia Proportion
+Total          0.2617     1.0000
+Constrained    0.1354     0.5173
+Unconstrained  0.1263     0.4827
+
+Eigenvalues, and their contribution to the variance 
+
+Importance of components:
+                         RDA1    RDA2    RDA3    RDA4    RDA5     PC1     PC2     PC3     PC4     PC5     PC6
+Eigenvalue            0.05573 0.04049 0.01672 0.01206 0.01039 0.03026 0.01864 0.01483 0.01337 0.01258 0.01085
+Proportion Explained  0.21292 0.15470 0.06388 0.04606 0.03970 0.11563 0.07120 0.05666 0.05107 0.04807 0.04144
+Cumulative Proportion 0.21292 0.36763 0.43151 0.47757 0.51727 0.63290 0.70410 0.76076 0.81183 0.85990 0.90134
+                           PC7     PC8      PC9
+Eigenvalue            0.009817 0.00885 0.007156
+Proportion Explained  0.037506 0.03381 0.027342
+Cumulative Proportion 0.938847 0.97266 1.000000
+
+Accumulated constrained eigenvalues
+Importance of components:
+                         RDA1    RDA2    RDA3    RDA4    RDA5
+Eigenvalue            0.05573 0.04049 0.01672 0.01206 0.01039
+Proportion Explained  0.41163 0.29908 0.12349 0.08905 0.07675
+Cumulative Proportion 0.41163 0.71071 0.83420 0.92325 1.00000
+
+
+Overall permutation test:
+Permutation test for rda under reduced model
+Permutation: free
+Number of permutations: 9999
+
+Model: rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected)
+         Df Variance      F Pr(>F)    
+Model     5  0.13539 1.9288  1e-04 ***
+Residual  9  0.12635                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Axis permutation test:
+Permutation test for rda under reduced model
+Forward tests for axes
+Permutation: free
+Number of permutations: 9999
+
+Model: rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected)
+         Df Variance      F Pr(>F)    
+RDA1      1 0.055730 3.9698 0.0002 ***
+RDA2      1 0.040492 3.2048 0.0002 ***
+RDA3      1 0.016720 1.4556 0.3374    
+RDA4      1 0.012056 1.1450 0.5795    
+RDA5      1 0.010392 1.0692 0.5795    
+Residual  9 0.126348                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Marginal permutation test:
+Permutation test for rda under reduced model
+Marginal effects of terms
+Permutation: free
+Number of permutations: 9999
+
+Model: rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected)
+         Df Variance      F Pr(>F)
+MBC       1 0.015697 1.1181 0.2833
+TK        1 0.012935 0.9214 0.5370
+pH        1 0.017602 1.2538 0.1976
+APP       1 0.015600 1.1112 0.3017
+NAG       1 0.012042 0.8577 0.6317
+Residual  9 0.126348              
+
+Marginal test with adjusted P values:
+ Community    Niche Variable Df   Variance   F_value  P_raw P_adjusted P_adjust_method Significance_raw
+       AMF Original      MBC  1 0.01569695 1.1181234 0.2833  0.5028333              BH               ns
+       AMF Original       TK  1 0.01293549 0.9214194 0.5370  0.6317000              BH               ns
+       AMF Original       pH  1 0.01760174 1.2538049 0.1976  0.5028333              BH               ns
+       AMF Original      APP  1 0.01559980 1.1112036 0.3017  0.5028333              BH               ns
+       AMF Original      NAG  1 0.01204160 0.8577458 0.6317  0.6317000              BH               ns
+ Significance_adjusted      VIF
+                    ns 4.650986
+                    ns 2.203496
+                    ns 2.947199
+                    ns 5.839609
+                    ns 8.206211
+
+Sequential permutation test:
+Permutation test for rda under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 9999
+
+Model: rda(formula = comm_hel ~ MBC + TK + pH + APP + NAG, data = env_selected)
+         Df Variance      F Pr(>F)    
+MBC       1 0.050114 3.5697 0.0002 ***
+TK        1 0.019079 1.3591 0.1384    
+pH        1 0.035170 2.5052 0.0011 ** 
+APP       1 0.018984 1.3523 0.1321    
+NAG       1 0.012042 0.8577 0.6317    
+Residual  9 0.126348                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-squared:
+ Community    Niche Sample_n ASV_n Environmental_variable_n R_squared Adjusted_R_squared
+       AMF Original       15  3304                        5 0.5172717          0.2490892

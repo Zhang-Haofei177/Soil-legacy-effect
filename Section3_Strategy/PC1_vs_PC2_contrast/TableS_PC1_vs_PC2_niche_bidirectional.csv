@@ -1,0 +1,17 @@
+Dimension,Axis,Niche,n_total,n_pos,n_neg,value
+Microbial community,PC1,Nodule,13,1,3,-2
+Microbial community,PC1,Rhizosphere,13,1,1,0
+Microbial community,PC1,Root,13,0,1,-1
+Microbial community,PC1,Rootzone,13,1,1,0
+Microbial community,PC2,Nodule,13,0,0,0
+Microbial community,PC2,Rhizosphere,13,0,0,0
+Microbial community,PC2,Root,13,0,0,0
+Microbial community,PC2,Rootzone,13,0,0,0
+Network topology,PC1,Nodule,8,1,0,1
+Network topology,PC1,Rhizosphere,8,0,4,-4
+Network topology,PC1,Root,8,0,7,-7
+Network topology,PC1,Rootzone,8,2,0,2
+Network topology,PC2,Nodule,8,0,0,0
+Network topology,PC2,Rhizosphere,8,0,0,0
+Network topology,PC2,Root,8,0,0,0
+Network topology,PC2,Rootzone,8,0,0,0

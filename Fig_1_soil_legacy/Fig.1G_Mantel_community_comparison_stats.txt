@@ -1,0 +1,11 @@
+===== 同一类别内两个群落的 Mantel r 比较 =====
+
+【Enzyme 类别】配对 Wilcoxon 检验
+Rhizobia 中位数: 0.4737967 
+AMF 中位数: 0.4670542 
+p 值: 0.25 
+
+【Nutrient 类别】配对 Wilcoxon 检验
+Rhizobia 中位数: 0.3829642 
+AMF 中位数: 0.5812437 
+p 值: 0.0009765625 

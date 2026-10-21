@@ -1,0 +1,15 @@
+中文图注
+
+图 X 土壤养分和土壤酶活性对不同施肥处理的响应。（a）土壤养分指标；（b）土壤酶活性指标。不同颜色的多边形分别表示 CK、M 和 NPK 处理。各顶点表示相应处理下该指标的平均值。为消除不同指标量纲和数值范围的影响，每个指标均以 CK、M 和 NPK 三个处理均值中的最大值进行归一化，归一化后的数值范围为 0–1，其中 1 表示该指标在三个处理中的最大平均值。星号（）表示该指标在不同处理间存在显著差异，显著性采用单因素方差分析（one-way ANOVA）检验，并使用 Tukey HSD 进行事后多重比较（，P < 0.05）。
+
+土壤养分指标缩写：TN，总氮（total nitrogen）；TP，总磷（total phosphorus）；AP，有效磷（available phosphorus）；TC，总碳（total carbon）；OM，有机质（organic matter）；NO₃⁻-N，硝态氮（nitrate nitrogen）；NH₄⁺-N，铵态氮（ammonium nitrogen）；MBC，微生物量碳（microbial biomass carbon）；MBN，微生物量氮（microbial biomass nitrogen）；AK，有效钾（available potassium）；TK，全钾（total potassium）。
+
+土壤酶活性指标缩写：BG，β-葡萄糖苷酶（β-glucosidase）；CBH，纤维二糖水解酶（cellobiohydrolase）；BX，β-木糖苷酶（β-xylosidase）；APP，酸性磷酸酶（acid phosphatase）；LAP，亮氨酸氨基肽酶（leucine aminopeptidase）；NAG，β-1,4-N-乙酰氨基葡萄糖苷酶（β-1,4-N-acetylglucosaminidase）；Urease，脲酶；AKP，碱性磷酸酶（alkaline phosphatase）。
+
+English Caption
+
+Figure X. Responses of soil nutrients and soil enzyme activities to different fertilization treatments. (a) Soil nutrient indices; (b) soil enzyme activity indices. Polygons of different colors represent the CK, M, and NPK treatments. Each vertex represents the treatment mean of the corresponding variable. To account for differences in units and numerical ranges among variables, the mean of each variable was normalized by the maximum mean observed across the CK, M, and NPK treatments. The resulting values range from 0 to 1, with 1 indicating the highest treatment mean for that variable. An asterisk () indicates a significant difference among treatments, as determined by one-way analysis of variance (ANOVA) followed by Tukey’s honestly significant difference (HSD) post hoc test (, P < 0.05).
+
+Abbreviations for soil nutrient indices: TN, total nitrogen; TP, total phosphorus; AP, available phosphorus; TC, total carbon; OM, organic matter; NO₃⁻-N, nitrate nitrogen; NH₄⁺-N, ammonium nitrogen; MBC, microbial biomass carbon; MBN, microbial biomass nitrogen; AK, available potassium; and TK, total potassium.
+
+Abbreviations for soil enzyme activities: BG, β-glucosidase; CBH, cellobiohydrolase; BX, β-xylosidase; APP, acid phosphatase; LAP, leucine aminopeptidase; NAG, β-1,4-N-acetylglucosaminidase; Urease, urease; and AKP, alkaline phosphatase.

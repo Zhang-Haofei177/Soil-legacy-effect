@@ -1,0 +1,2 @@
+"Analysis","Community","Niche","n_samples","n_ASVs","n_environmental_variables","selected_variables","maximum_VIF","R2","adjusted_R2","overall_F","overall_P","n_significant_variables_BH","significant_variables_BH"
+"Rhizobia_Original","Rhizobia","Original",15,1709,4,"AP;TK;APP;BG",6.21318557514649,0.412258931471357,0.1771625040599,1.75357378251367,2e-04,0,"None"
