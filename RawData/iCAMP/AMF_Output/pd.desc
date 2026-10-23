@@ -1,0 +1,5 @@
+new("big.matrix.descriptor", description = list(sharedType = "FileBacked", 
+    filename = "pd.bin", dirname = "E:/施肥类型的遗留效应/08_Figures/Fig_iCAMP/AMF_Output/", 
+    totalRows = 2570L, totalCols = 2570L, rowOffset = c(0, 2570
+    ), colOffset = c(0, 2570), nrow = 2570, ncol = 2570, rowNames = NULL, 
+    colNames = NULL, type = "double", separated = FALSE))

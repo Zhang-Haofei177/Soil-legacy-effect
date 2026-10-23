@@ -1,0 +1,5 @@
+new("big.matrix.descriptor", description = list(sharedType = "FileBacked", 
+    filename = "pd.bin", dirname = "E:/施肥类型的遗留效应/08_Figures/Fig_iCAMP/Rhizobia_Output/", 
+    totalRows = 1088L, totalCols = 1088L, rowOffset = c(0, 1088
+    ), colOffset = c(0, 1088), nrow = 1088, ncol = 1088, rowNames = NULL, 
+    colNames = NULL, type = "double", separated = FALSE))

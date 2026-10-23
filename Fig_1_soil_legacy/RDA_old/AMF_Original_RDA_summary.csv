@@ -1,2 +1,0 @@
-"Analysis","Community","Niche","n_samples","n_ASVs","n_environmental_variables","selected_variables","maximum_VIF","R2","adjusted_R2","overall_F","overall_P","n_significant_variables_BH","significant_variables_BH"
-"AMF_Original","AMF","Original",15,3304,4,"AP;TK;APP;BG",6.21318557514649,0.482261538580446,0.275166154012624,2.32869283681457,1e-04,0,"None"
