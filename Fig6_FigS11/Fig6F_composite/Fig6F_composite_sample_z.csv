@@ -1,0 +1,181 @@
+"sample","niche","treatment","function_group","z"
+"CK.Z.1","RZS","CK","N fixation",-0.90234612983864
+"CK.Z.1","RZS","CK","Nitrification",-0.198166047688183
+"CK.Z.1","RZS","CK","Denitrification",-0.0197822910825911
+"CK.Z.2","RZS","CK","N fixation",-1.41758143803215
+"CK.Z.2","RZS","CK","Nitrification",-0.214188123985531
+"CK.Z.2","RZS","CK","Denitrification",-0.789148867355696
+"CK.Z.3","RZS","CK","N fixation",-1.33761840352393
+"CK.Z.3","RZS","CK","Nitrification",-0.689156086216793
+"CK.Z.3","RZS","CK","Denitrification",-0.660841751280218
+"CK.Z.4","RZS","CK","N fixation",-1.39440507230482
+"CK.Z.4","RZS","CK","Nitrification",-0.209536434956882
+"CK.Z.4","RZS","CK","Denitrification",-0.377654036254185
+"CK.Z.5","RZS","CK","N fixation",-0.535034874924226
+"CK.Z.5","RZS","CK","Nitrification",-0.538743167181822
+"CK.Z.5","RZS","CK","Denitrification",-0.799088245026127
+"M.Z.1","RZS","PM","N fixation",1.55614026774658
+"M.Z.1","RZS","PM","Nitrification",0.453027761491757
+"M.Z.1","RZS","PM","Denitrification",0.933763964862471
+"M.Z.2","RZS","PM","N fixation",0.696072125778988
+"M.Z.2","RZS","PM","Nitrification",0.212211694409246
+"M.Z.2","RZS","PM","Denitrification",0.850555553237074
+"M.Z.3","RZS","PM","N fixation",1.58274000678568
+"M.Z.3","RZS","PM","Nitrification",-0.0760966733280194
+"M.Z.3","RZS","PM","Denitrification",0.52543886314688
+"M.Z.4","RZS","PM","N fixation",1.00245421811686
+"M.Z.4","RZS","PM","Nitrification",0.0486982253071892
+"M.Z.4","RZS","PM","Denitrification",0.991868082288974
+"M.Z.5","RZS","PM","N fixation",-0.281677806289035
+"M.Z.5","RZS","PM","Nitrification",0.0963715474488113
+"M.Z.5","RZS","PM","Denitrification",0.67818008004608
+"NPK.Z.1","RZS","NPK","N fixation",-0.00810816761992625
+"NPK.Z.1","RZS","NPK","Nitrification",0.426273013137154
+"NPK.Z.1","RZS","NPK","Denitrification",-0.951126132129005
+"NPK.Z.2","RZS","NPK","N fixation",0.779994704194907
+"NPK.Z.2","RZS","NPK","Nitrification",0.0768509349299223
+"NPK.Z.2","RZS","NPK","Denitrification",-0.83437571436921
+"NPK.Z.3","RZS","NPK","N fixation",0.18804521593625
+"NPK.Z.3","RZS","NPK","Nitrification",-0.11312529384844
+"NPK.Z.3","RZS","NPK","Denitrification",-0.386687723114596
+"NPK.Z.4","RZS","NPK","N fixation",0.121130982562705
+"NPK.Z.4","RZS","NPK","Nitrification",0.46209711679412
+"NPK.Z.4","RZS","NPK","Denitrification",0.746634018729132
+"NPK.Z.5","RZS","NPK","N fixation",-0.0498056285892749
+"NPK.Z.5","RZS","NPK","Nitrification",0.263481533687473
+"NPK.Z.5","RZS","NPK","Denitrification",0.0922641983010085
+"CK.RH.1","RS","CK","N fixation",-2.01571255362989
+"CK.RH.1","RS","CK","Nitrification",-0.617523457610767
+"CK.RH.1","RS","CK","Denitrification",-0.460379482403761
+"CK.RH.2","RS","CK","N fixation",-1.19933442782068
+"CK.RH.2","RS","CK","Nitrification",-1.05720909203596
+"CK.RH.2","RS","CK","Denitrification",-0.612218900186208
+"CK.RH.3","RS","CK","N fixation",-1.32338381040132
+"CK.RH.3","RS","CK","Nitrification",-0.719988310585014
+"CK.RH.3","RS","CK","Denitrification",-0.960265338560257
+"CK.RH.4","RS","CK","N fixation",0.40623898924357
+"CK.RH.4","RS","CK","Nitrification",-1.14469774024177
+"CK.RH.4","RS","CK","Denitrification",-1.31601039014336
+"CK.RH.5","RS","CK","N fixation",-0.0975805519891454
+"CK.RH.5","RS","CK","Nitrification",-1.59027298935741
+"CK.RH.5","RS","CK","Denitrification",-0.859888474343607
+"M.RH.1","RS","PM","N fixation",-0.338191423267406
+"M.RH.1","RS","PM","Nitrification",-0.696009032630565
+"M.RH.1","RS","PM","Denitrification",-1.30791933879935
+"M.RH.2","RS","PM","N fixation",1.68883267862984
+"M.RH.2","RS","PM","Nitrification",0.255852828655543
+"M.RH.2","RS","PM","Denitrification",1.03154299740246
+"M.RH.3","RS","PM","N fixation",1.36591686243715
+"M.RH.3","RS","PM","Nitrification",0.307550291446655
+"M.RH.3","RS","PM","Denitrification",0.432859178497597
+"M.RH.4","RS","PM","N fixation",-0.253327983982938
+"M.RH.4","RS","PM","Nitrification",0.33767035712621
+"M.RH.4","RS","PM","Denitrification",0.243329129427863
+"M.RH.5","RS","PM","N fixation",-0.37494566180457
+"M.RH.5","RS","PM","Nitrification",0.394979585003841
+"M.RH.5","RS","PM","Denitrification",0.288822222828323
+"NPK.RH.1","RS","NPK","N fixation",0.716517042966649
+"NPK.RH.1","RS","NPK","Nitrification",0.969132787155555
+"NPK.RH.1","RS","NPK","Denitrification",0.967678296884542
+"NPK.RH.2","RS","NPK","N fixation",0.934958492585081
+"NPK.RH.2","RS","NPK","Nitrification",0.920697700346752
+"NPK.RH.2","RS","NPK","Denitrification",0.656228794516494
+"NPK.RH.3","RS","NPK","N fixation",0.0166420122812932
+"NPK.RH.3","RS","NPK","Nitrification",0.890046371736623
+"NPK.RH.3","RS","NPK","Denitrification",0.649413288963402
+"NPK.RH.4","RS","NPK","N fixation",0.103034793275473
+"NPK.RH.4","RS","NPK","Nitrification",0.996466541795528
+"NPK.RH.4","RS","NPK","Denitrification",0.677104805392585
+"NPK.RH.5","RS","NPK","N fixation",0.370335541476891
+"NPK.RH.5","RS","NPK","Nitrification",0.753304159194779
+"NPK.RH.5","RS","NPK","Denitrification",0.569703210523271
+"CK.RT.1","RE","CK","N fixation",0.193475434286021
+"CK.RT.1","RE","CK","Nitrification",-0.888661437829653
+"CK.RT.1","RE","CK","Denitrification",-0.267039971264144
+"CK.RT.2","RE","CK","N fixation",-1.57396310452023
+"CK.RT.2","RE","CK","Nitrification",-0.762469654741712
+"CK.RT.2","RE","CK","Denitrification",-0.695082728091901
+"CK.RT.3","RE","CK","N fixation",-0.100965954953581
+"CK.RT.3","RE","CK","Nitrification",-0.41593615459909
+"CK.RT.3","RE","CK","Denitrification",0.106960765672707
+"CK.RT.4","RE","CK","N fixation",0.357166175623004
+"CK.RT.4","RE","CK","Nitrification",-0.364743062402281
+"CK.RT.4","RE","CK","Denitrification",-0.211483572098653
+"CK.RT.5","RE","CK","N fixation",0.133353411759557
+"CK.RT.5","RE","CK","Nitrification",-0.581462777228863
+"CK.RT.5","RE","CK","Denitrification",0.227264318289365
+"M.RT.1","RE","PM","N fixation",-0.730262332763995
+"M.RT.1","RE","PM","Nitrification",-0.432486084710858
+"M.RT.1","RE","PM","Denitrification",0.846486146187737
+"M.RT.2","RE","PM","N fixation",-0.721128927654973
+"M.RT.2","RE","PM","Nitrification",0.244349262522217
+"M.RT.2","RE","PM","Denitrification",0.208627293682885
+"M.RT.3","RE","PM","N fixation",3.10999058168281
+"M.RT.3","RE","PM","Nitrification",-0.0948750387052279
+"M.RT.3","RE","PM","Denitrification",0.119626783156658
+"M.RT.4","RE","PM","N fixation",0.215295972431532
+"M.RT.4","RE","PM","Nitrification",-0.00598296350921123
+"M.RT.4","RE","PM","Denitrification",0.223399338066846
+"M.RT.5","RE","PM","N fixation",-0.167958696066329
+"M.RT.5","RE","PM","Nitrification",0.190705487413619
+"M.RT.5","RE","PM","Denitrification",0.680194950038813
+"NPK.RT.1","RE","NPK","N fixation",-0.348524238462288
+"NPK.RT.1","RE","NPK","Nitrification",0.167262823258007
+"NPK.RT.1","RE","NPK","Denitrification",-0.460412512282692
+"NPK.RT.2","RE","NPK","N fixation",-0.282292315040495
+"NPK.RT.2","RE","NPK","Nitrification",0.184362231175074
+"NPK.RT.2","RE","NPK","Denitrification",-0.789978522711859
+"NPK.RT.3","RE","NPK","N fixation",0.1485711288735
+"NPK.RT.3","RE","NPK","Nitrification",0.716422952306086
+"NPK.RT.3","RE","NPK","Denitrification",-0.351348129196439
+"NPK.RT.4","RE","NPK","N fixation",0.257405559772178
+"NPK.RT.4","RE","NPK","Nitrification",1.48832130844636
+"NPK.RT.4","RE","NPK","Denitrification",1.18522920430605
+"NPK.RT.5","RE","NPK","N fixation",-0.490162694966696
+"NPK.RT.5","RE","NPK","Nitrification",0.555193108605504
+"NPK.RT.5","RE","NPK","Denitrification",-0.822443363755366
+"CK.N.1","NE","CK","N fixation",1.43129084183594
+"CK.N.1","NE","CK","Nitrification",0.982504990396107
+"CK.N.1","NE","CK","Denitrification",-0.251406364453859
+"CK.N.2","NE","CK","N fixation",1.30558337126988
+"CK.N.2","NE","CK","Nitrification",-0.0413182751420697
+"CK.N.2","NE","CK","Denitrification",0.18075079864294
+"CK.N.3","NE","CK","N fixation",1.27302567709995
+"CK.N.3","NE","CK","Nitrification",0.218699497888539
+"CK.N.3","NE","CK","Denitrification",-0.362219567303711
+"CK.N.4","NE","CK","N fixation",1.26215421053499
+"CK.N.4","NE","CK","Nitrification",0.617743443359713
+"CK.N.4","NE","CK","Denitrification",-0.828004802277731
+"CK.N.5","NE","CK","N fixation",1.21322624162358
+"CK.N.5","NE","CK","Nitrification",0.18831695416953
+"CK.N.5","NE","CK","Denitrification",-0.50534874707753
+"M.N.1","NE","PM","N fixation",-0.348077762252504
+"M.N.1","NE","PM","Nitrification",0.571228802115411
+"M.N.1","NE","PM","Denitrification",0.965832004930585
+"M.N.2","NE","PM","N fixation",-1.0703191891386
+"M.N.2","NE","PM","Nitrification",-1.15670575148441
+"M.N.2","NE","PM","Denitrification",-0.886549903967671
+"M.N.3","NE","PM","N fixation",-0.202873809522428
+"M.N.3","NE","PM","Nitrification",-0.547388473405171
+"M.N.3","NE","PM","Denitrification",0.424837031276012
+"M.N.4","NE","PM","N fixation",-0.0762175471453569
+"M.N.4","NE","PM","Nitrification",1.33635822481895
+"M.N.4","NE","PM","Denitrification",1.34400645090315
+"M.N.5","NE","PM","N fixation",-0.546054574449346
+"M.N.5","NE","PM","Nitrification",-1.7460390495404
+"M.N.5","NE","PM","Denitrification",-0.654707625974227
+"NPK.N.1","NE","NPK","N fixation",-0.601089498244808
+"NPK.N.1","NE","NPK","Nitrification",-0.177359379122773
+"NPK.N.1","NE","NPK","Denitrification",0.277969149656591
+"NPK.N.2","NE","NPK","N fixation",-0.91569141381009
+"NPK.N.2","NE","NPK","Nitrification",-0.599181807689254
+"NPK.N.2","NE","NPK","Denitrification",-0.111936399072722
+"NPK.N.3","NE","NPK","N fixation",-1.33600381201029
+"NPK.N.3","NE","NPK","Nitrification",-1.03660019139181
+"NPK.N.3","NE","NPK","Denitrification",-1.54662322983598
+"NPK.N.4","NE","NPK","N fixation",-0.702503509781253
+"NPK.N.4","NE","NPK","Nitrification",0.52438174219739
+"NPK.N.4","NE","NPK","Denitrification",0.522940062229291
+"NPK.N.5","NE","NPK","N fixation",-0.686449226009679
+"NPK.N.5","NE","NPK","Nitrification",0.865359272830248
+"NPK.N.5","NE","NPK","Denitrification",1.43046114232485
